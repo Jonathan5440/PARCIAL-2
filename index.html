@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Demo Wireframe — Newsletter/Layout</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top utility bar: search (derecha) + nav -->
+  <header class="topbar">
+    <nav class="nav">
+      <a class="brand" href="#" aria-label="Inicio">📰 WireDemo</a>
+      <ul class="nav-links" role="menubar">
+        <li><a href="#" role="menuitem" class="active">Home</a></li>
+        <li><a href="#" role="menuitem">Products</a></li>
+        <li><a href="#" role="menuitem" id="nav-download">Download</a></li>
+        <li><a href="#" role="menuitem">Buy</a></li>
+        <li><a href="#" role="menuitem">About</a></li>
+      </ul>
+
+      <form id="searchForm" class="search">
+        <input id="searchInput" type="search" placeholder="Buscar..." aria-label="Buscar"/>
+        <button type="submit" class="btn small">Go</button>
+      </form>
+    </nav>
+  </header>
+
+  <!-- Hero image grande -->
+  <section class="hero" aria-label="Imagen destacada">
+    <img src="assets/hero.svg" alt="Imagen principal del sitio"/>
+  </section>
+
+  <!-- Contenido principal 2 columnas: izquierda contenido; derecha sidebar -->
+  <main class="content">
+    <section class="left">
+      <h2 class="headline">Top Story Headline</h2>
+
+      <div class="story">
+        <figure class="story-image">
+          <img src="assets/square-1.svg" alt="Imagen de la noticia"/>
+        </figure>
+
+        <div class="story-text">
+          <h3>Text description</h3>
+          <p id="desc">
+            Esta es una descripción de ejemplo para simular las líneas del boceto.
+            Puedes editarla, ocultarla o estilizarla con los botones de abajo usando DOM.
+          </p>
+          <div class="actions">
+            <button id="btnDownload" class="btn">Download</button>
+            <button id="btnPurchase" class="btn outline">Purchase</button>
+            <button id="btnToggleDesc" class="btn ghost">Mostrar/Ocultar</button>
+          </div>
+        </div>
+      </div>
+
+      <hr class="divider"/>
+
+      <!-- Galería inferior (cuatro imágenes) -->
+      <section aria-label="Galería" class="gallery" id="gallery">
+        <figure data-title="montaña"><img src="assets/thumb-1.svg" alt="Image montaña"><figcaption>Montaña</figcaption></figure>
+        <figure data-title="ciudad"><img src="assets/thumb-2.svg" alt="Image ciudad"><figcaption>Ciudad</figcaption></figure>
+        <figure data-title="playa"><img src="assets/thumb-3.svg" alt="Image playa"><figcaption>Playa</figcaption></figure>
+        <figure data-title="bosque"><img src="assets/thumb-4.svg" alt="Image bosque"><figcaption>Bosque</figcaption></figure>
+      </section>
+    </section>
+
+    <!-- Sidebar derecha -->
+    <aside class="right" aria-label="Barra lateral">
+      <div class="card">
+        <h3>Social</h3>
+        <div class="video">
+          <button id="videoPlay" aria-label="Reproducir">▶</button>
+          <span id="videoStatus" class="muted">Detenido</span>
+        </div>
+        <button id="btnShare" class="btn block">Share &amp; Links</button>
+      </div>
+
+      <div class="card">
+        <h3>Navigate</h3>
+        <ul class="navigate">
+          <li><a href="#">Item Name</a></li>
+          <li><a href="#">Item Name</a></li>
+          <li><a href="#">Item Name</a></li>
+          <li><a href="#">Item Name</a></li>
+        </ul>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="footer">
+    <small>A monthly newsletter brought to you by <strong>Company Name</strong>.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
